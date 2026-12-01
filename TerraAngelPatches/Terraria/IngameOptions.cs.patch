@@ -43,14 +43,10 @@
  
              num18++;
              vector6.X -= num;
-@@ -1094,17 +_,6 @@
-             if (rightHover == num18)
-             {
-                 UILinkPointNavigator.Shortcuts.OPTIONS_BUTTON_SPECIALFEATURE = 1;
--            }
--
--            num18++;
--            vector6.X += num;
+@@ -1098,16 +_,6 @@
+ 
+             num18++;
+             vector6.X += num;
 -            if (DrawRightSide(sb, Lang.menu[(int)(247 + Main.FrameSkipMode)].Value, num18, vector6, vector7, rightScale[num18], (rightScale[num18] - num4) / (num5 - num4)))
 -            {
 -                rightHover = num18;
@@ -58,6 +54,9 @@
 -                {
 -                    Main.CycleFrameSkipMode();
 -                }
-             }
- 
-             num18++;
+-            }
+-
+-            num18++;
+             if (DrawRightSide(sb, Language.GetTextValue("UI.LightMode_" + Lighting.Mode), num18, vector6, vector7, rightScale[num18], (rightScale[num18] - num4) / (num5 - num4)))
+             {
+                 rightHover = num18;
