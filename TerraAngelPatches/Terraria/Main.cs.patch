@@ -1,5 +1,13 @@
 --- src/Terraria/Terraria/Main.cs
 +++ src/TerraAngel/Terraria/Main.cs
+@@ -14,7 +_,6 @@
+ using System.Text.RegularExpressions;
+ using System.Threading;
+ using System.Threading.Tasks;
+-using System.Windows.Forms;
+ using Microsoft.Win32;
+ using Microsoft.Xna.Framework;
+ using Microsoft.Xna.Framework.Graphics;
 @@ -26,7 +_,6 @@
  using ReLogic.Graphics;
  using ReLogic.Localization.IME;

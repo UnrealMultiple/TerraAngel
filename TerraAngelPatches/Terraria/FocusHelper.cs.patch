@@ -1,5 +1,10 @@
 --- src/Terraria/Terraria/FocusHelper.cs
 +++ src/TerraAngel/Terraria/FocusHelper.cs
+@@ -1,4 +_,3 @@
+-using System.Windows.Forms;
+ using ReLogic.OS;
+ using Terraria.Testing;
+ 
 @@ -137,10 +_,7 @@
          wantsToPause = !IsSelectedApplication && Main.netMode == 0 && flag;
          if (Platform.IsWindows)
