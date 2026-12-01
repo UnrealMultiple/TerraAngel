@@ -1,6 +1,6 @@
 --- src/Terraria/Terraria/Terraria.csproj
 +++ src/TerraAngel/Terraria/Terraria.csproj
-@@ -3,42 +_,217 @@
+@@ -3,42 +_,219 @@
    <PropertyGroup>
      <OutputType>WinExe</OutputType>
      <Nullable>enable</Nullable>
@@ -54,7 +54,6 @@
 +  <!-- New libraries added -->
 +  <ItemGroup>
 +    <ProjectReference Include="..\..\..\Open.NAT\Open.Nat\Open.Nat.csproj" />
-+    <ProjectReference Include="..\..\..\CSharpEval\CSharpEval\CSharpEval.csproj" />
 +    <ProjectReference Include="..\..\..\TNA\FNA.Core.csproj" />
 +    <ProjectReference Include="..\..\..\TrProtocol\src\TrProtocol\TrProtocol.csproj">
 +      <Aliases>TrProtocol</Aliases>
@@ -84,6 +83,9 @@
 +    <PackageReference Include="GetText.NET" Version="8.0.5" />
 +    <PackageReference Include="Hexa.NET.ImGui" Version="2.2.9" />
 +    <PackageReference Include="LargeAddressAware" Version="1.0.6" />
++    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
++    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="5.12.0" />
++    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Features" Version="5.12.0" />
 +    <PackageReference Include="MP3Sharp" Version="1.0.5" />
 +    <PackageReference Include="NVorbis" Version="0.10.5" />
 +    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.5" />

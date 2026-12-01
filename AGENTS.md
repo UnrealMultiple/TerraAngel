@@ -20,7 +20,6 @@ TerraAngel/
 │       └── TerraAngel.Tests/               #     Test project (broken, ignore it)
 ├── TNA/                                    # Submodule: custom FNA runtime
 ├── TrProtocol/                             # Submodule: net packet models for NetDebugger
-├── CSharpEval/                             # Submodule: C# REPL engine for the in-game console
 ├── Open.NAT/                               # Submodule: dependency of vanilla game
 ├── TerraAngelSetup/                        # Toolchain project for setting up
 ├── steam/                                  # SteamCMD + vanilla game files, only used on linux
