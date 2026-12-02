@@ -67,7 +67,7 @@ public static class SpecialNetMessage
     public static void SendInventorySlot(int slot, int itemId, int stack = 1, int prefix = 0)
     {
         using var builder = new PacketBuilder();
-        builder.WriteInventorySlot(slot, stack, prefix, itemId);
+        builder.WriteInventorySlot(slot, itemId, stack, prefix);
         builder.Send();
     }
 }
