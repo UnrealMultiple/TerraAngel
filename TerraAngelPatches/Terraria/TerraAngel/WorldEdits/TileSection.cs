@@ -664,22 +664,22 @@ public class TileSectionPaster
                     if (TileUtil.TileDirtGrass[tile.type])
                     {
                         await LimiterAcquireAsync(placeLimiter);
-                        pb.WritePlayerPlaceTile(x, y, TileID.Dirt, resetToNormal: false);
+                        pb.WritePlayerPlaceTile(world.X, world.Y, TileID.Dirt, resetToNormal: false);
                     }
                     if (TileUtil.TileMudGrass[tile.type])
                     {
                         await LimiterAcquireAsync(placeLimiter);
-                        pb.WritePlayerPlaceTile(x, y, TileID.Mud, resetToNormal: false);
+                        pb.WritePlayerPlaceTile(world.X, world.Y, TileID.Mud, resetToNormal: false);
                     }
                     if (TileUtil.TileAshGrass[tile.type])
                     {
                         await LimiterAcquireAsync(placeLimiter);
-                        pb.WritePlayerPlaceTile(x, y, TileID.Ash, resetToNormal: false);
+                        pb.WritePlayerPlaceTile(world.X, world.Y, TileID.Ash, resetToNormal: false);
                     }
                     if (Main.tileMoss[tile.type])
                     {
                         await LimiterAcquireAsync(placeLimiter);
-                        pb.WritePlayerPlaceTile(x, y, TileID.Stone, resetToNormal: false);
+                        pb.WritePlayerPlaceTile(world.X, world.Y, TileID.Stone, resetToNormal: false);
                     }
 
                     await LimiterAcquireAsync(placeLimiter);
