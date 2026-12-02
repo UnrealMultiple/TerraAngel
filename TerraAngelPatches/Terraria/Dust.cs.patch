@@ -1,6 +1,6 @@
 --- src/Terraria/Terraria/Dust.cs
 +++ src/TerraAngel/Terraria/Dust.cs
-@@ -53,18 +_,20 @@
+@@ -54,18 +_,20 @@
          return dust;
      }
  
@@ -26,7 +26,7 @@
          if (Main.gamePaused)
          {
              return 6000;
-@@ -80,10 +_,8 @@
+@@ -86,10 +_,8 @@
              return 6000;
          }
  
@@ -38,7 +38,7 @@
          {
              return 6000;
          }
-@@ -273,6 +_,12 @@
+@@ -279,6 +_,12 @@
          }
  
          int num = NewDust(rf.position, 0, 0, rf.type);
@@ -51,7 +51,7 @@
          Dust obj = Main.dust[num];
          obj.position = rf.position;
          obj.velocity = rf.velocity;
-@@ -290,7 +_,6 @@
+@@ -296,7 +_,6 @@
          obj.customData = rf.customData;
          return obj;
      }
@@ -59,7 +59,7 @@
      public static Dust QuickDust(int x, int y, Color color)
      {
          return QuickDust(new Point(x, y), color);
-@@ -433,6 +_,7 @@
+@@ -439,6 +_,7 @@
              return;
          }
  

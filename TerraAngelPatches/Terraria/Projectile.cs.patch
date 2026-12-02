@@ -79,7 +79,7 @@
          if (flag)
          {
              for (float num3 = 0f; num3 < 1f; num3 += 0.5f)
-@@ -56181,7 +_,7 @@
+@@ -56187,7 +_,7 @@
                  AI_GetMyGroupIndexAndFillBlackList(blacklist, out var index2, out var totalIndexesInGroup2);
                  AI_156_GetIdlePosition(index2, totalIndexesInGroup2, out var idleSpot2, out var _);
                  velocity = Vector2.Zero;
@@ -88,7 +88,7 @@
                  if (Main.rand.Next(20) == 0)
                  {
                      int num6 = AI_156_TryAttackingNPCs(blacklist);
-@@ -56204,7 +_,7 @@
+@@ -56210,7 +_,7 @@
              AI_GetMyGroupIndexAndFillBlackList(blacklist, out var index3, out var totalIndexesInGroup3);
              AI_156_GetIdlePosition(index3, totalIndexesInGroup3, out var idleSpot3, out var idleRotation3);
              velocity = Vector2.Zero;
@@ -97,7 +97,7 @@
              rotation = rotation.AngleLerp(idleRotation3, 0.45f);
              if (Main.rand.Next(20) == 0)
              {
-@@ -57360,11 +_,6 @@
+@@ -57366,11 +_,6 @@
              {
                  for (int j = num12; j < num13; j++)
                  {
@@ -109,7 +109,7 @@
                      vector5.X = i * 16;
                      vector5.Y = j * 16;
                      if (!(vector3.X + 10f > vector5.X) || !(vector3.X < vector5.X + 16f) || !(vector3.Y + 10f > vector5.Y) || !(vector3.Y < vector5.Y + 16f))
-@@ -57549,11 +_,6 @@
+@@ -57555,11 +_,6 @@
          else if (ai[0] == 2f)
          {
              Point point3 = base.Center.ToTileCoordinates();
@@ -121,7 +121,7 @@
              bool flag = true;
              if (AI_007_GrapplingHooks_CanTileBeLatchedOnTo(Main.tile[point3.X, point3.Y]))
              {
-@@ -58299,16 +_,6 @@
+@@ -58305,16 +_,6 @@
              int num4 = (int)(base.Center.Y / 16f);
              _ = position.Y / 16f;
              int num5 = (int)((position.Y + (float)height) / 16f);
@@ -138,7 +138,7 @@
              if (velocity.Y > 0f)
              {
                  velocity.Y *= 0.5f;
-@@ -58587,16 +_,6 @@
+@@ -58593,16 +_,6 @@
              int num8 = (int)(base.Center.Y / 16f);
              _ = position.Y / 16f;
              int num9 = (int)((position.Y + (float)height) / 16f);
@@ -155,7 +155,7 @@
              if (velocity.Y > 0f)
              {
                  velocity.Y *= 0.5f;
-@@ -58703,21 +_,6 @@
+@@ -58709,21 +_,6 @@
      private float AI_061_FishingBobber_GetWaterLine(int X, int Y)
      {
          float result = position.Y + (float)height;
@@ -177,7 +177,7 @@
          if (Main.tile[X, Y - 1].liquid > 0)
          {
              result = Y * 16;
-@@ -72776,7 +_,17 @@
+@@ -72782,7 +_,17 @@
                  num37 = 5f;
              }
  
@@ -195,7 +195,7 @@
              ai[0] += 1f;
              ai[1] += 1f;
              bool flag8 = false;
-@@ -72796,7 +_,7 @@
+@@ -72802,7 +_,7 @@
              {
                  ai[1] = 0f;
                  flag9 = true;
@@ -204,7 +204,7 @@
                  {
                      float num39 = player.inventory[player.selectedItem].shootSpeed * scale;
                      Vector2 vector18 = vector;
-@@ -72848,7 +_,21 @@
+@@ -72854,7 +_,21 @@
              {
                  bool flag10 = false;
                  flag10 = !flag8 || player.CheckMana(player.inventory[player.selectedItem].mana, pay: true);
@@ -227,7 +227,7 @@
                  {
                      if (ai[0] == 1f)
                      {
-@@ -83087,11 +_,6 @@
+@@ -83082,11 +_,6 @@
  
                  int num726 = (int)position.X / 16;
                  int num727 = (int)position.Y / 16;
@@ -239,7 +239,7 @@
                  if (Main.tile[num726, num727].type == 127 && Main.tile[num726, num727].active())
                  {
                      WorldGen.KillTile(num726, num727);
-@@ -84547,7 +_,7 @@
+@@ -84542,7 +_,7 @@
                                  Vector2 value14 = vector78.RotatedBy(((num939 == 0) ? 1f : (-1f)) * ((float)Math.PI * 2f) / (num934 * 2f));
                                  for (float num940 = 0f; num940 < num937; num940++)
                                  {

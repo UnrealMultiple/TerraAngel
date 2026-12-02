@@ -1,6 +1,6 @@
 --- src/Terraria/Terraria/GameInput/PlayerInput.cs
 +++ src/TerraAngel/Terraria/GameInput/PlayerInput.cs
-@@ -956,8 +_,10 @@
+@@ -957,8 +_,10 @@
      {
          return _buttonsLocked.Contains(keyName);
      }
@@ -12,7 +12,7 @@
      {
          SettingsForUI.UpdateCounters();
          Triggers.Reset();
-@@ -1548,7 +_,9 @@
+@@ -1561,7 +_,9 @@
          return flag;
      }
  
@@ -23,7 +23,7 @@
      {
          bool flag = false;
          MouseInfoOld = MouseInfo;
-@@ -1639,8 +_,6 @@
+@@ -1652,8 +_,6 @@
              {
                  flag2 = true;
              }
@@ -32,7 +32,7 @@
          }
  
          if (Main.blockKey != Keys.None.ToString())
-@@ -1865,7 +_,6 @@
+@@ -1878,7 +_,6 @@
              ListenFor(null, InputMode.Keyboard);
              Main.blockKey = newKey;
              Main.blockInput = false;
@@ -40,7 +40,7 @@
          }
  
          if (CurrentlyRebinding && _listeningInputMode == InputMode.KeyboardUI)
-@@ -1888,7 +_,6 @@
+@@ -1901,7 +_,6 @@
              ListenFor(null, InputMode.KeyboardUI);
              Main.blockKey = newKey;
              Main.blockInput = false;
@@ -48,7 +48,7 @@
          }
  
          FixDerpedRebinds();
-@@ -1987,7 +_,7 @@
+@@ -2000,7 +_,7 @@
          {
              Main.SmartCursorWanted_GamePad = false;
              Matrix matrix = Main.GameViewMatrix.ZoomMatrix * Main.GameViewMatrix.EffectMatrix;
